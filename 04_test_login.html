@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Weekend Wars 9.0 – Aanmelden</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui;background:#111;color:#f4f4f4;margin:0;padding:24px 16px}main{max-width:480px;margin:32px auto;padding:24px;background:#202024;border:1px solid #444;border-radius:16px}h1{color:#ff5969;margin:0}small,p{line-height:1.5}small{color:#bbb}label{display:block;margin-top:12px}input,button,select{width:100%;padding:12px;margin:6px 0;border-radius:8px;font:inherit}input,select{background:#111;color:white;border:1px solid #777}button{background:#b52335;color:white;border:0;cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}button.secondary{background:#444}hr{border:0;border-top:1px solid #444;margin:20px 0}[hidden]{display:none!important}#status{white-space:pre-wrap;overflow-wrap:anywhere}
+:root{color-scheme:dark;--accent:#941f35;--rose:#d48b9b}body{background:#101012;color:#f3f0ef;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.55}.wrap,main{max-width:1040px;margin:auto;padding:18px 20px 48px}header{border-bottom:1px solid #302d30;padding:12px 0;gap:12px}h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.035em;margin:20px 0 4px;color:#f3f0ef}h2{letter-spacing:-.025em}a{color:var(--rose)}button,.primary{background:var(--accent);border-radius:9px}button.secondary{background:#29272b}.eyebrow,.tag,.num{color:var(--rose);letter-spacing:.13em}.card,.panel,.tile,.orgtile{background:#1b1b1e;border:1px solid #333034;border-radius:12px;box-shadow:none}.card,.panel{padding:16px;margin:12px 0}.hero-home,.orghero,.hero{background:linear-gradient(110deg,#211c20,#301923);border:1px solid #483039;border-radius:14px;padding:24px;margin:14px 0}.hero-home h2,.orghero h2,.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.08;margin:8px 0;letter-spacing:-.045em}.hero-home em,.hero em{color:var(--rose)}.hero-home p,.orghero p{margin:5px 0}.sigbrand{display:inline-flex;align-items:center;gap:10px;color:#d48b9b;text-align:left}.sigbrand svg{width:38px;height:38px;flex:none}.sigbrand b{display:block;color:#f3f0ef;font-size:14px;letter-spacing:.14em}.sigbrand small{display:block;color:#aaa4aa;font-size:9px;letter-spacing:.15em}.sigicon{width:24px;height:24px;color:var(--rose);flex:none}.tiles,.orgtiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile,.orgtile{min-height:108px;padding:14px;gap:5px;position:relative;transition:border-color .18s,transform .18s}.tile strong,.orgtile strong{font-size:16px}.tile:hover,.orgtile:hover{border-color:var(--rose);transform:translateY(-2px)}.tile .sigicon,.orgtile .sigicon{margin-bottom:4px}.sigmenu{position:relative;margin-left:auto}.sigmenu summary{list-style:none;cursor:pointer;padding:9px;border:1px solid #39343a;border-radius:9px;display:flex;align-items:center;gap:8px}.sigmenu summary::-webkit-details-marker{display:none}.sigmenu nav{position:absolute;right:0;top:calc(100% + 8px);z-index:20;width:min(280px,80vw);background:#201e22;border:1px solid #454047;border-radius:12px;padding:8px;box-shadow:0 12px 40px #0008;display:grid;gap:4px}.sigmenu nav button{display:flex;align-items:center;gap:10px;background:transparent;text-align:left;width:100%;padding:10px}.sigmenu nav button:hover{background:#38252e}.sigmenu nav .sigicon{width:18px;height:18px}.game-nav{display:none}.sigcaption{color:#aaa4aa;font-size:12px;letter-spacing:.08em}.sigplaceholder{border:1px dashed #50444b;border-radius:10px;padding:14px;color:#b8afb5}.sigline{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #353035}.sigline:last-child{border:0}.sigline strong{flex:1}.siglabel{font-size:11px;color:var(--rose);letter-spacing:.12em}.stat{font-size:28px}.grid{gap:10px}button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:3px}@media(min-width:800px){.tiles,.orgtiles{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:460px){.wrap,main{padding:12px 14px 32px}.tile,.orgtile{padding:12px;min-height:105px}.hero-home,.orghero,.hero{padding:18px}.sigbrand b{font-size:12px}.sigbrand svg{width:30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}main{max-width:460px;background:#1b1b1e;border:1px solid #39343a;border-radius:16px;margin:5vh auto;padding:28px}body{padding:16px}main .sigbrand{margin-bottom:24px}main h1{font-size:34px}main button{width:100%}</style></head><body><main>
+<span class="sigbrand"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 9 12 38 24 19 36 38 45 9M12 9 20 30M36 9 28 30" fill="none" stroke="currentColor" stroke-width="2.8"/></svg><span><b>WEEKEND WARS</b><small>THE MÜNSTER EDITION</small></span></span><p class="siglabel">PRIVATE EVENT · 06–09 MEI 2027</p><h1>Every secret has a price.</h1><small>MOOSHOAFZENGERS · 9.0 · Ontwikkelversie</small>
+<p id="status" role="status" aria-live="polite">Sessie controleren…</p>
+<section id="invite" hidden><form id="inviteForm"><label for="code">Persoonlijke uitnodigingscode</label><input id="code" placeholder="WW-..." autocomplete="off" required><button>Ontgrendel</button></form></section>
+<section id="recovery" hidden><hr><h2>Account herstellen</h2><p>Geen toegang meer tot je spelersaccount? Vraag de eigenaar om een eenmalige herstelcode.</p><form id="recoveryForm"><label for="recoveryCode">Herstelcode</label><input id="recoveryCode" type="password" placeholder="WWR-..." autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="100" required><button>Account herstellen</button></form></section>
+<section id="account" hidden><hr><form id="accountForm"><label for="email">E-mailadres bestaand account</label><input id="email" type="email" autocomplete="username" required><label for="password">Wachtwoord</label><input id="password" type="password" autocomplete="current-password" required><button>Aanmelden</button></form></section>
+<section id="profile" hidden><label for="edition">Weekendeditie</label><select id="edition"></select><p id="welcome"></p><p id="roles"></p><button id="player" disabled hidden>Spelersdashboard</button><button id="admin" disabled hidden>Beheerdersdashboard</button><small id="navNote"></small></section>
+<button id="retry" class="secondary" hidden>Opnieuw controleren</button>
+<button id="out" class="secondary" hidden>Uitloggen</button>
+</main><script type="module">
+import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const PROJECT_URL='https://zdezfkqmhbociagldlgo.supabase.co';
+const PUBLISHABLE_KEY='sb_publishable_c-MVxESLRtAU1xtzZyD1Gg_ytJB18pR';
+const sb=createClient(PROJECT_URL,PUBLISHABLE_KEY);
+const $=id=>document.getElementById(id);
+let busy=false, revision=0, profiles=[], activeUid=null, queued=false, refreshPending=false;
+const status=message=>{$('status').textContent=message};
+function clearProfile(){profiles=[];$('profile').hidden=true;$('edition').replaceChildren();$('welcome').textContent='';$('roles').textContent='';$('player').hidden=true;$('admin').hidden=true;$('navNote').textContent=''}
+function clearView(){clearProfile();$('invite').hidden=true;$('recovery').hidden=true;$('recoveryCode').value='';$('account').hidden=true;$('out').hidden=true;$('retry').hidden=true}
+function lock(value){busy=value;for(const e of document.querySelectorAll('form input,form button,#out,#retry,#edition,#player,#admin'))e.disabled=value}
+function renderProfile(){
+ const p=profiles[Number($('edition').value)];if(!p){clearProfile();return}
+ const roles=p.roles;
+ $('welcome').textContent='Welkom, '+p.player_name+'!';
+ $('roles').textContent='Rollen: '+(roles.join(', ')||'geen');
+ $('player').hidden=!roles.includes('player');
+ $('admin').hidden=!roles.some(r=>['reviewer','game_master','owner'].includes(r));
+ $('navNote').textContent=$('player').hidden&&$('admin').hidden?'Geen toegang: er zijn geen geldige rollen toegekend.':profiles.length!==1?'Meerdere edities worden nog niet ondersteund.':'Kies je dashboard.';for(const id of ['player','admin'])$(id).disabled=busy||profiles.length!==1;
+}
+async function verifiedUser(){
+ const {data:{session},error}=await sb.auth.getSession();if(error)throw error;
+ if(!session)return null;
+ const {data:{user},error:ue}=await sb.auth.getUser();if(ue)throw ue;
+ if(!user||user.id!==session.user.id)throw Error('Sessie gewijzigd. Probeer opnieuw.');
+ return user;
+}
+async function refresh(){
+ const ticket=++revision;clearView();status('Sessie controleren…');
+ try{
+  const user=await verifiedUser();if(ticket!==revision)return;
+  activeUid=user?.id??null;
+  if(!user){$('invite').hidden=false;$('recovery').hidden=false;$('account').hidden=false;status('Meld je aan of herstel je spelersaccount.');return}
+  $('out').hidden=false;
+  const {data,error}=await sb.rpc('get_my_weekend_roles');if(error)throw error;
+  const current=await verifiedUser();if(ticket!==revision)return;
+  if(current?.id!==user.id){scheduleRefresh();return}
+  if(!Array.isArray(data)||data.some(p=>!p.player_id||!p.weekend_id||!Array.isArray(p.roles)||p.roles.some(r=>typeof r!=='string')))throw Error('Ongeldig profiel ontvangen.');
+  profiles=data;
+  if(!profiles.length){$('invite').hidden=false;$('recovery').hidden=user.is_anonymous!==true;status('Account nog niet gekoppeld. Gebruik je uitnodigingscode of herstelcode.');return}
+  profiles.forEach((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=p.weekend_title;$('edition').append(o)});
+  $('profile').hidden=false;renderProfile();status('Persoonlijke sessie actief.');
+ }catch(e){if(ticket!==revision)return;clearView();$('retry').hidden=false;$('out').hidden=false;status('Sessiecontrole mislukt. Controleer je verbinding en probeer opnieuw.')}
+}
+function scheduleRefresh(){refreshPending=true;if(queued||busy)return;queued=true;setTimeout(async()=>{queued=false;if(busy)return;if(refreshPending){refreshPending=false;await refresh()}},0)}
+async function action(work){
+ if(busy)return;lock(true);++revision;clearView();status('Even geduld…');
+ try{await work();await refresh()}catch(e){await refresh();status('Niet gelukt: '+(e?.message||'Onbekende fout.'))}finally{lock(false);if(profiles.length)renderProfile();if(refreshPending)scheduleRefresh()}
+}
+$('inviteForm').onsubmit=e=>{e.preventDefault();const code=$('code').value.trim();$('code').value='';action(async()=>{
+ let user=await verifiedUser();
+ if(!user){const r=await sb.auth.signInAnonymously();if(r.error)throw r.error;user=await verifiedUser()}
+ if(!user)throw Error('Geen geldige sessie.');
+ const existing=await sb.rpc('get_my_weekend_roles');if(existing.error)throw existing.error;
+ if(!Array.isArray(existing.data))throw Error('Profielcontrole mislukt.');
+ if(existing.data.length)throw Error('Dit account is al gekoppeld.');
+ const {data:{session},error:sessionError}=await sb.auth.getSession();if(sessionError)throw sessionError;
+ if(!session?.access_token||session.user.id!==user.id)throw Error('Sessie gewijzigd.');
+ const pinned=createClient(PROJECT_URL,PUBLISHABLE_KEY,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false},accessToken:async()=>session.access_token});
+ const r=await pinned.rpc('redeem_weekend_invite',{p_code:code});if(r.error)throw r.error;
+ if(!r.data?.[0]?.player_id)throw Error(r.data?.[0]?.player_name||'Ongeldige of gebruikte uitnodigingscode.');
+})};
+$('recoveryForm').onsubmit=e=>{e.preventDefault();if(busy)return;const code=$('recoveryCode').value.trim().toUpperCase();$('recoveryCode').value='';if(!/^WWR-[0-9A-F]{32}$/.test(code)){status('Controleer het formaat van je herstelcode.');return}action(async()=>{
+ let user=await verifiedUser();
+ if(!user){const r=await sb.auth.signInAnonymously();if(r.error)throw Error('Gastaccount aanmaken mislukt. Probeer opnieuw.');user=await verifiedUser()}
+ if(!user||user.is_anonymous!==true)throw Error('Gebruik een ongekoppeld gastaccount.');
+ const {data:{session},error}=await sb.auth.getSession();if(error||!session?.access_token||session.user.id!==user.id)throw Error('Sessie gewijzigd. Probeer opnieuw.');
+ const pinned=createClient(PROJECT_URL,PUBLISHABLE_KEY,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false},accessToken:async()=>session.access_token});
+ const existing=await pinned.rpc('get_my_weekend_roles');if(existing.error||!Array.isArray(existing.data))throw Error('Profielcontrole mislukt.');
+ if(existing.data.length)throw Error('Dit account is al gekoppeld.');
+ const result=await pinned.rpc('redeem_weekend_recovery',{p_code:code});
+ if(result.error)throw Error('Herstel niet bevestigd. Controleer je account voordat je opnieuw probeert.');
+ if(result.data?.ok!==true||!result.data?.player_id)throw Error(result.data?.message==='Te veel pogingen. Probeer het later opnieuw.'?result.data.message:'Herstelcode ongeldig of niet beschikbaar.');
+ const current=await verifiedUser();if(current?.id!==user.id)throw Error('Sessie gewijzigd. Controleer je account.');
+})};
+$('accountForm').onsubmit=e=>{e.preventDefault();const email=$('email').value.trim(),password=$('password').value;$('password').value='';action(async()=>{
+ if(await verifiedUser())throw Error('Log eerst uit voordat je van account wisselt.');
+ const r=await sb.auth.signInWithPassword({email,password});if(r.error)throw r.error;
+})};
+$('out').onclick=()=>{if(busy)return;if(!confirm('Uitloggen? Bij een gastaccount kan een gebruikte uitnodigingscode niet opnieuw worden gebruikt. Vraag zo nodig de eigenaar om een herstelcode.'))return;action(async()=>{const {error}=await sb.auth.signOut({scope:'local'});if(error)throw error;$('code').value='';$('password').value='';$('email').value=''})};
+$('retry').onclick=()=>{if(!busy)action(async()=>{})};
+$('edition').onchange=renderProfile;
+for(const [id,path] of [['player','07_dashboard_veilig.html'],['admin','08_admin_dashboard.html']])$(id).onclick=()=>{if(!busy&&profiles.length===1&&!$(id).hidden&&!$(id).disabled)location.href=path};
+sb.auth.onAuthStateChange((event,session)=>{const uid=session?.user?.id??null;if(uid!==activeUid){++revision;clearView();scheduleRefresh()}});
+window.addEventListener('pageshow',e=>{if(e.persisted){++revision;clearView();scheduleRefresh()}});
+refresh();
+</script></body></html>
